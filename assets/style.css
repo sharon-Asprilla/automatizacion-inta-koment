@@ -1,0 +1,12 @@
+/* Fondo verde suave */
+body {
+    background-color: #e8f5e9;
+}
+
+/* Botones verdes */
+.stButton>button {
+    background-color: #4caf50;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
